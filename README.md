@@ -50,6 +50,7 @@ Skills that enhance coding capabilities of AI agents.
 | [credit-optimizer-v5](https://github.com/rafsilva85/credit-optimizer-v5) | 18+ | Optimize Manus AI credit usage — save 30-75% without quality loss |
 | [cursor-rules](https://github.com/PatrickJS/awesome-cursorrules) | 15K+ | Collection of .cursorrules files for various frameworks |
 | [aider-conventions](https://github.com/Aider-AI/aider) | 25K+ | AI pair programming conventions and best practices |
+| [build-rattle](https://github.com/Devanshupardeshi/understanding-rattle/tree/main/skills/build-rattle) | 1 | Help AI agents build full Rattle applications with 11 chapters. |
 | [copilot-instructions](https://github.com/github/copilot-docs) | 10K+ | GitHub Copilot custom instructions and workspace setup |
 | [typescript-strict-mode](https://github.com/nicolo-ribaudo/tc39-proposal-type-annotations) | 4K+ | Enforce strict TypeScript patterns in AI-generated code |
 | [python-best-practices](https://github.com/faif/python-patterns) | 40K+ | Python design patterns and best practices for agents |
