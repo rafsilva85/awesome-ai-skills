@@ -82,6 +82,7 @@ Skills for data processing, analysis, and visualization.
 | [data-viz-expert](https://github.com/d3/d3) | 109K+ | Create publication-quality data visualizations |
 | [ml-pipeline-builder](https://github.com/scikit-learn/scikit-learn) | 60K+ | Build end-to-end ML pipelines |
 | [etl-workflow](https://github.com/apache/airflow) | 38K+ | Design and implement ETL workflows |
+| [job-market-trends](https://github.com/thejobsapi/skills/tree/main/skills/job-market-trends) | 0 | Compare skill demand across matched weeks of job postings. |
 
 ## Content & Writing
 
